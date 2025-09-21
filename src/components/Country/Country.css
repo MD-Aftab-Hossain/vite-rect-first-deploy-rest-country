@@ -1,0 +1,11 @@
+.country{
+    border: 3px solid green;
+    border-radius: 10px;
+    margin: 10px;
+}
+.green{
+    background-color: greenyellow;
+}
+.yellow{
+    background-color: yellow;
+}
